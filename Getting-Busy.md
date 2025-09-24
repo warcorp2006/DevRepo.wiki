@@ -1,4 +1,4 @@
-<img src='https://gillceerenpluralsight.blob.core.windows.net/files/pluralsight.png' height='60' alt='Pluralsight Logo' />
+<img src='https://github.com/warcorp2006/DevRepo/blob/main/assets/PS-horizontal-color-fill-blue-text.png' height='60' alt='Pluralsight Logo' />
 
 # Top Line
 
