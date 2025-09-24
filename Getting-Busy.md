@@ -1,3 +1,5 @@
+<img src='https://gillceerenpluralsight.blob.core.windows.net/files/pluralsight.png' height='60' alt='Pluralsight Logo' />
+
 # Top Line
 
 Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros quis urna.
