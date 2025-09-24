@@ -1,4 +1,4 @@
 * [Homey Page](Home)
 * Quick starts
+  * [Getting Busy](Getting-Busy)
   * [Samples](Samples)
-  * [Getting Busy](Getting Busy)
